@@ -1,0 +1,1 @@
+The ChronoCity online environment enables everybody to explore the fascinating 3D world around them. Find your adress, share your view with friends and conduct on-the-fly change detection - anywhere.
